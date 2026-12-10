@@ -52,18 +52,19 @@ The application analyzes the candidate's resume and helps generate relevant inte
 
 AI-Interviewer-App/
 │
+├── streamlit/
+│
+├── .gitignore
+├── PRD.md
 ├── app.py
+├── ai_helpers.py
+├── auth.py
+├── avatar.py
+├── landing.py
+├── utils.py
 ├── requirements.txt
-├── README.md
 │
-├── agents/
-│   └── ...
-│
-├── utils/
-│   └── ...
-│
-└── assets/
-    └── ...
+└── README.md...
 
 Note: Update the folder structure above to match the actual files in your GitHub repository.
 
