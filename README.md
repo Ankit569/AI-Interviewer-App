@@ -1,6 +1,6 @@
 🤖 AI Interviewer App
 
-An AI-powered interview preparation platform that helps candidates practice job interviews using their resumes and target job roles. Get personalized interview questions, practice through text or video interviews, and receive a final performance score.
+An AI-powered interview preparation platform built with Python and Streamlit. It helps candidates practice job interviews through personalized questions, resume analysis, text-based interviews, and real-time AI conversations powered by Beyond Presence.
 
 🚀 Live Demo
 
@@ -8,27 +8,26 @@ Try the application here:
 
 "Launch AI Interviewer App" (https://ai-interviewer-app.streamlit.app/)
 
-""Open in Streamlit" (https://static.streamlit.io/badges/streamlit_badge_black_white.svg)" (https://ai-interviewer-app.streamlit.app/)
+📌 About the Project
 
-📌 Project Overview
+The AI Interviewer App is designed to simulate an interactive interview experience.
 
-The AI Interviewer App simulates a real interview experience using artificial intelligence.
+Candidates can enter their name, select their desired job role, and upload their resume in PDF format. The application analyzes the resume and generates relevant interview questions based on the candidate's profile and target role.
 
-Users can enter their personal details, select the job role they are applying for, upload their resume in PDF format, and choose between text-based or video-based interviews.
-
-The application analyzes the candidate's resume and helps generate relevant interview questions. At the end of the interview, users receive a score to understand their performance and identify areas for improvement.
+Users can choose between text-based interviews and real-time conversational interviews. The application evaluates interview responses and provides a final performance score to help candidates understand their strengths and areas for improvement.
 
 ✨ Key Features
 
-- Candidate Information: Enter your name and target job role.
+- User Information: Enter your name and target job role.
 - Resume Upload: Upload your resume in PDF format.
-- AI Resume Analysis: Extract and analyze information from the uploaded resume.
-- Personalized Questions: Generate interview questions based on the candidate's resume and selected role.
-- Text Interview: Practice answering interview questions through text.
-- Video Interview: Experience a video-based interview.
-- Performance Evaluation: Evaluate interview responses.
-- Final Score: Receive an interview performance score.
-- Interview Preparation: Identify areas where you can improve.
+- AI Resume Analysis: Analyze uploaded resume information.
+- Personalized Interview Questions: Generate questions based on the resume and selected job role.
+- Text-Based Interview: Practice interviews through text conversations.
+- Real-Time AI Conversation: Interactive real-time interview conversations using Beyond Presence.
+- Video Interview Experience: Practice through an AI-powered conversational interview experience.
+- Interview Evaluation: Evaluate candidate responses.
+- Performance Scoring: Receive a final interview performance score.
+- Interview Preparation: Identify strengths and areas that need improvement.
 
 🔄 How It Works
 
@@ -36,17 +35,22 @@ The application analyzes the candidate's resume and helps generate relevant inte
 2. Enter your name.
 3. Select the job role you are applying for.
 4. Upload your resume in PDF format.
-5. Allow the application to analyze your resume.
-6. Choose Text Interview or Video Interview.
-7. Answer the interview questions.
-8. Receive your final interview score.
+5. Let the application analyze your resume.
+6. Choose your preferred interview mode.
+7. Start answering personalized interview questions.
+8. Interact with the AI interviewer in real time when using the conversational interview mode.
+9. Receive your final interview performance score.
 
 🛠️ Tech Stack
 
-- Programming Language: Python
-- Frontend / Web Framework: Streamlit
-- AI Integration: AI-powered question generation and evaluation
-- Document Format: PDF
+Technology| Purpose
+Python| Core programming language
+Streamlit| Web application framework
+Beyond Presence| Real-time AI conversation
+PDF Processing| Resume upload and processing
+AI Integration| Interview question generation and evaluation
+Git & GitHub| Version control and project hosting
+Streamlit Community Cloud| Application deployment
 
 📂 Project Structure
 
@@ -63,18 +67,31 @@ AI-Interviewer-App/
 ├── landing.py
 ├── utils.py
 ├── requirements.txt
-│
-└── README.md...
+└── README.md
 
-Note: Update the folder structure above to match the actual files in your GitHub repository.
+File Description
+
+File| Description
+"app.py"| Main application entry point
+"ai_helpers.py"| AI-related helper functions
+"auth.py"| Authentication functionality
+"avatar.py"| Avatar-related functionality
+"landing.py"| Application landing page
+"utils.py"| Reusable utility functions
+"PRD.md"| Product requirements document
+"requirements.txt"| Project dependencies
+"streamlit/"| Additional Streamlit project resources
+".gitignore"| Files excluded from Git tracking
 
 ⚙️ Installation and Setup
+
+Follow these steps to run the project locally.
 
 1. Clone the Repository
 
 git clone https://github.com/Ankit569/AI-Interviewer-App.git
 
-2. Navigate to the Project Folder
+2. Navigate to the Project Directory
 
 cd AI-Interviewer-App
 
@@ -92,35 +109,38 @@ venv\Scripts\activate
 
 pip install -r requirements.txt
 
-6. Configure Environment Variables
+6. Configure API Credentials
 
-Add the API keys required by the application to your local environment or Streamlit secrets.
+Configure the required API credentials and environment variables for the AI services and Beyond Presence integration.
 
-Never upload API keys or passwords to GitHub.
+For Streamlit deployment, configure secrets through Streamlit Community Cloud.
+
+Important: Never upload API keys, tokens, or passwords to GitHub.
 
 7. Run the Application
 
 streamlit run app.py
 
-The application will open in your browser.
+The application will start locally and open in your browser.
 
 🎯 Project Objectives
 
-- Make interview preparation more accessible.
-- Help candidates practice interviews independently.
-- Provide personalized interview experiences.
-- Improve confidence and communication skills.
-- Help candidates understand their interview performance.
+- Make interview preparation accessible to candidates.
+- Provide personalized interview practice.
+- Create interactive real-time AI interview experiences.
+- Help candidates prepare for different job roles.
+- Evaluate interview performance.
+- Help candidates identify areas for improvement.
 
 🔮 Future Improvements
 
-- Real-time AI interview conversations.
-- More advanced resume analysis.
-- Detailed feedback for every answer.
-- Communication and confidence evaluation.
+- Detailed feedback for every interview answer.
+- Advanced resume matching with job descriptions.
 - Interview history and performance tracking.
-- Support for additional job roles.
-- Personalized improvement recommendations.
+- Personalized learning recommendations.
+- More job-role-specific interview questions.
+- Improved communication and answer-quality evaluation.
+- Advanced interview analytics.
 
 👨‍💻 Developer
 
@@ -131,8 +151,10 @@ Ankit Mayur
 
 ⭐ Support
 
-If you find this project useful, consider giving the repository a star on GitHub!
+If you find this project useful, consider giving this repository a star on GitHub.
+
+Feedback and suggestions are always welcome!
 
 ---
 
-Built with Python and Streamlit ❤️
+Built with Python, Streamlit and Beyond Presence ❤️
